@@ -1,3 +1,3 @@
 # NEW FILE
 
-New Folder
+New File
